@@ -1,0 +1,40 @@
+*{
+    margin: 25px auto;
+
+}
+
+.main{
+    border: 1px solid lightpink;
+    border-radius: 15px;
+    background-color: lightpink;
+    width: 300px;
+    height: 400px;
+}
+.res{
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    margin: 40px 70px;
+    text-align: center;
+    align-content: center;
+
+}
+.but{
+    border: 3px solid whitesmoke;
+    border-radius: 100px;
+    width: 80px;
+    height: 80px;
+    background-color: lightpink;
+    font-size: x-large;
+    color: white;
+
+}
+.but:hover{
+    transform: scale(1.2);
+    background-color: rgb(234, 127, 145);
+}
+.buts{
+     display: flex;
+    justify-content: space-evenly;
+}
