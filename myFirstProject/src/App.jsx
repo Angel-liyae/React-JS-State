@@ -1,4 +1,4 @@
-// import Counterdemo from './components/Counterdemo'
+import Counterdemo from './components/Counterdemo'
 // import State from './components/State'
 // import Ecommerce from './components/Ecommerce'
 // import Exercisetask from './components/Exercisetask'
@@ -11,7 +11,7 @@ function App() {
   return (
     <>
 
-      {/* <Counterdemo/> */}
+      <Counterdemo/>
       {/* <State /> */}
       {/* <Ecommerce /> */}
       {/* <Exercisetask/> */}

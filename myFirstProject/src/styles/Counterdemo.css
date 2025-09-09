@@ -5,3 +5,23 @@
     font-size: larger;
     border: 2px dashed black;
 }
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   align-self: center;
+}
+
+.hide{
+     height: 50px;
+    width: 200px;
+    font-weight: bold;
+    font-size: larger;
+    border: 2px solid black;
+    
+}
+
+.hide:hover{
+    transform: scale(1.1);
+}
